@@ -1,8 +1,8 @@
 # Weekly 1-on-1 Pairs
-📅 **Week of 2026-12-12**
+📅 **Week of 2026-12-18**
 
-- Rishabh 🤝 Jerry
-- David 🤝 Zack
-- Urvashi 🤝 Dalia
-- Isabella 🤝 Prachiti
-- Pablo 🤝 Sergio
+- Urvashi 🤝 Sergio
+- Isabella 🤝 David
+- Prachiti 🤝 Rishabh
+- Jerry 🤝 Zack
+- Pablo 🤝 Dalia
